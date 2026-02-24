@@ -1,0 +1,29 @@
+h1{
+    color: blue;
+}
+h2{
+    color: red;
+}
+h3{
+    color: aqua;
+}
+h4{
+    color: beige;
+}
+h5{
+    color: blueviolet;
+}
+h6{
+    color: coral;
+}
+p{
+    color: crimson;
+}
+span{
+    color: deeppink;
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
